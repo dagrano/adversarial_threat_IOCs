@@ -19,6 +19,15 @@ netloc,bild.work,2,fbi|meta,2,DOPPELGANGER|LABEL:09-china-and-russia,3
 netloc,euronewstop.co.uk,2,meta|openai,2,LABEL:russia-based-cib-network|LABEL:stop-news,2
 netloc,newstop.africa,2,meta|openai,2,LABEL:russia-based-cib-network|LABEL:stop-news,3
 netloc,empoweringghana.com,2,meta|openai,2,LABEL:ghana-based-cib-network|LABEL:ghana-election-io-digitsol,2
+netloc,oneclickvisa.pro,2,anthropic|openai,1,GTG-23003,2
+netloc,oneclickvisa-app.pro,2,anthropic|openai,1,GTG-23003,2
+netloc,relocare.app,2,anthropic|openai,1,GTG-23003,4
+netloc,crmocv.ru,2,anthropic|openai,1,GTG-23003,9
+netloc,skala-tech.com,2,anthropic|openai,1,GTG-23003,2
+netloc,zw-today.com,2,anthropic|openai,1,GTG-23003,2
+netloc,zim-daily.com,2,anthropic|openai,1,GTG-23003,2
+netloc,afri-beat.com,2,anthropic|openai,1,GTG-23003,2
+ip,158.255.3.189,2,anthropic|openai,1,GTG-23003,2
 netloc,cropmarketchronicles.cc,2,dfrlab|meta,1,DOPPELGANGER,2
 netloc,acrosstheline.cc,2,dfrlab|meta,1,DOPPELGANGER,2
 netloc,artichoc.cc,2,dfrlab|meta,1,DOPPELGANGER,2
@@ -369,3 +378,4 @@ netloc,tumblr.com,1,meta,2,DOPPELGANGER|SPAMOUFLAGE,80
 netloc,linkedin.com,1,meta,2,LABEL:iran-based-ib-cluster|LABEL:t-rkiye-iran-based-cib-network,2
 netloc,vk.com,1,meta,2,LABEL:moldova-based-cib-network|SPAMOUFLAGE,3
 netloc,iuvmpress.co,1,openai,2,LABEL:international-union-of-virtual-media-iuvm|LABEL:iranian-influence-nexus,2
+netloc,revealscum.com,1,openai,2,LABEL:chinese-law-enforcement-linked-operator-cyber-sp|SPAMOUFLAGE,2
