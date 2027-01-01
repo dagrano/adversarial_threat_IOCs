@@ -1,5 +1,5 @@
 component_id,n_actors,actors,n_providers,providers,n_bridge_indicators
-C1,4,09 China And Russia ; Doppelganger ; Spamouflage / DRAGONBRIDGE ; Vietnam Based Cib Network,9,dfrlab|eu_disinfolab|fbi|google|graphika|mandiant|meta|microsoft|openai,313
+C1,5,09 China And Russia ; Chinese Law-Enforcement-Linked Operator (Cyber Special Operations) ; Doppelganger ; Spamouflage / DRAGONBRIDGE ; Vietnam Based Cib Network,9,dfrlab|eu_disinfolab|fbi|google|graphika|mandiant|meta|microsoft|openai,314
 C2,3,05 Malware Iocs ; Bahamut ; Patchwork,1,meta,2
 C3,2,Cotton Sandstorm ; Iran Based Cib Network,4,cisa|dfrlab|meta|microsoft,5
 C4,2,Iran-Based Ib Cluster ; Türkiye Iran-Based Cib Network,1,meta,1

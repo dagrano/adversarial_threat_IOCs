@@ -2,10 +2,11 @@ actor_id,actor_name,is_named,country,n_providers,providers,n_rows
 DOPPELGANGER,Doppelganger,True,Russia,7,dfrlab|eu_disinfolab|fbi|google|meta|microsoft|openai,6571
 SPAMOUFLAGE,Spamouflage / DRAGONBRIDGE,True,China,6,google|graphika|mandiant|meta|microsoft|openai,554
 COTTON-SANDSTORM,Cotton Sandstorm,True,Iran,4,cisa|dfrlab|meta|microsoft,47
-APT42,APT42,True,Iran,3,dfrlab|google|microsoft,5
+APT42,APT42,True,Iran,3,dfrlab|google|microsoft,6
 APT43,APT43,True,North Korea,3,google|microsoft|openai,4
 IRA,Internet Research Agency,True,Russia,3,google|meta|x,6
 STORM-2035,Storm-2035,True,Iran,3,meta|microsoft|openai,8
+GTG-23003,Skala deceptive war recruitment,True,Russia,2,anthropic|openai,52
 ZERO-ZENO,Zero Zeno (STOIC),True,Israel,2,meta|openai,2
 CHARCOAL-TYPHOON,Charcoal Typhoon,True,China,2,microsoft|openai,2
 CRIMSON-SANDSTORM,Crimson Sandstorm,True,Iran,2,microsoft|openai,2
@@ -58,9 +59,18 @@ LABEL:unc2970,Unc2970,False,North Korea,1,google,1
 LABEL:unc5356,Unc5356,False,,1,google,6
 LABEL:unc6418,Unc6418,False,,1,google,1
 LABEL:unc795,Unc795,False,China,1,google,1
+LABEL:apt27,Apt27,False,China,1,google,1
+LABEL:apt45,Apt45,False,,1,google,1
+LABEL:operation-overload,Operation Overload,False,Russia,1,google,1
+LABEL:russia-nexus-ukraine-intrusion-activity,Russia-Nexus Ukraine Intrusion Activity,False,Russia,1,google,3
+LABEL:teampcp-unc6780,Teampcp (Unc6780),False,,1,google,2
+LABEL:unc2814,Unc2814,False,,1,google,1
+LABEL:unc5673,Unc5673,False,China,1,google,3
+LABEL:unc6201,Unc6201,False,China,1,google,1
+LABEL:unattributed-ai-enabled-malware-gtig,Unattributed Ai-Enabled Malware (Gtig),False,,1,google,3
 LABEL:dprk-aerospace-defense-clusters,Dprk Aerospace/Defense Clusters,False,North Korea,1,google,1
 LABEL:iranian-influence-actors,Iranian Influence Actors,False,Iran,1,google,1
-UNC1069,UNC1069,True,North Korea,1,google,2
+UNC1069,UNC1069,True,North Korea,1,google,4
 LABEL:prc-nexus-automated-exploitation-group,Prc-Nexus Automated-Exploitation Group,False,China,1,google,1
 APT24,APT24,True,China,1,google,1
 SANDWORM,Sandworm (APT44),True,Russia,1,google,1
@@ -68,6 +78,12 @@ LABEL:unc5792,Unc5792,False,Russia,1,google,1
 LABEL:unc6240-shinyhunters,Unc6240 (Shinyhunters),False,,1,google,1
 LABEL:unc6508,Unc6508,False,China,1,google,1
 LABEL:unc6780-teampcp,Unc6780 (Teampcp),False,,1,google,2
+LABEL:cybercriminals-jieyou-phaas,Cybercriminals (Jieyou Phaas),False,,1,google,1
+LABEL:leaky-castle,Leaky Castle,False,China,1,google,1
+LABEL:unattributed-cairn-operator,Unattributed Cairn Operator,False,,1,google,1
+LABEL:unattributed-pentagi-operator-asia,Unattributed Pentagi Operator (Asia),False,,1,google,1
+LABEL:unattributed-exploit-agent-operator,Unattributed Exploit_Agent Operator,False,,1,google,2
+LABEL:unattributed-offensive-ai-frameworks-gtig,Unattributed Offensive Ai Frameworks (Gtig),False,,1,google,6
 UNC1151,Ghostwriter (UNC1151),True,Belarus,1,mandiant,7
 LABEL:12-bangladesh-and-vietnam,12 Bangladesh And Vietnam,False,Vietnam,1,meta,10
 LABEL:03-china,03 China,False,China,1,meta,26
@@ -249,6 +265,16 @@ LABEL:nine-emdash-line,Nine-Emdash Line,False,China,1,openai,3
 LABEL:prc-government-linked-authoritarian-tooling,Prc Government-Linked Authoritarian Tooling,False,China,1,openai,1
 LABEL:russian-language-malware-tooling-developer,Russian-Language Malware Tooling Developer,False,Russia,1,openai,1
 LABEL:uta0388-unk-droppitch,Uta0388 / Unk_Droppitch,False,China,1,openai,5
+LABEL:chinese-law-enforcement-linked-operator-cyber-sp,Chinese Law-Enforcement-Linked Operator (Cyber Special Operations),False,China,1,openai,5
+LABEL:date-bait,Date Bait,False,Cambodia,1,openai,5
+LABEL:false-witness,False Witness,False,Cambodia,1,openai,4
+LABEL:fish-food-rybar,Fish Food (Rybar),False,Russia,1,openai,5
+LABEL:no-bell,No Bell,False,Russia,1,openai,5
+LABEL:silver-lining-playbook,Silver Lining Playbook,False,China,1,openai,6
+LABEL:trolling-stone,Trolling Stone,False,Pakistan,1,openai,6
+LABEL:chatgpt-compromise-cluster-linked-to-tech-and-ta,Chatgpt Compromise Cluster (Linked To Tech And Tariffs),False,China,1,openai,1
+LABEL:data-center-bandwagon,Data Center Bandwagon,False,China,1,openai,3
+LABEL:tech-and-tariffs,Tech And Tariffs,False,China,1,openai,2
 LABEL:indonesia-targeting-network,Indonesia-Targeting Network,False,Indonesia,1,tiktok,1
 LABEL:tiktok-cio-takedowns-15-operations-jan-apr,"Tiktok Cio Takedowns (15 Operations, Jan-Apr )",False,,1,tiktok,1
 LABEL:uk-targeting-network,Uk-Targeting Network,False,United Kingdom,1,tiktok,1

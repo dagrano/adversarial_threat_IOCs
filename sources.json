@@ -9,7 +9,9 @@
       "reports": [
         {"date": "2025-03-01", "title": "Detecting and Countering Malicious Uses of Claude: March 2025", "url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025", "status": "ingested"},
         {"date": "2025-08-27", "title": "Detecting and countering misuse of AI: August 2025", "url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025", "status": "ingested"},
-        {"date": "2026-09-10", "title": "Detecting and countering misuse of AI: September 2026", "url": "https://www.anthropic.com/threat-intelligence-report-september-2026", "status": "ingested"}
+        {"date": "2026-06-03", "title": "What we learned mapping a year's worth of AI-enabled cyber threats", "url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack", "status": "reviewed", "note": "Retrospective/methodology (832 banned accounts mapped to MITRE ATT&CK, Mar 2025-Mar 2026); names no actors and publishes no atomic indicators -- not ingested."},
+        {"date": "2026-09-10", "title": "Detecting and countering misuse of AI: September 2026", "url": "https://www.anthropic.com/threat-intelligence-report-september-2026", "status": "ingested"},
+        {"date": "2026-12-15", "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", "status": "ingested", "note": "GTG-23003; Russia-based deceptive recruitment (Skala Technologies LLC front) + fake-news influence network + OneClickVisa surveillance app."}
       ]
     },
     "openai": {
@@ -23,7 +25,10 @@
         {"date": "2024-10-09", "title": "Influence and cyber operations: an update (October 2024)", "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf", "status": "ingested"},
         {"date": "2025-02-21", "title": "Disrupting malicious uses of our models: an update (February 2025)", "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf", "status": "ingested"},
         {"date": "2025-06-05", "title": "Disrupting malicious uses of AI: June 2025", "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf", "status": "ingested"},
-        {"date": "2025-10-07", "title": "Disrupting malicious uses of AI: October 2025", "url": "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf", "status": "ingested"}
+        {"date": "2025-10-07", "title": "Disrupting malicious uses of AI: October 2025", "url": "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf", "status": "ingested"},
+        {"date": "2026-02-25", "title": "Disrupting malicious uses of AI: February 2026", "url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf", "status": "ingested", "note": "Seven operations: scams Date Bait + False Witness (Cambodia), Silver Lining Playbook (PRC virtual targeting), IO Trolling Stone (pro-Rudnev) + No Bell + Fish Food/Rybar (Russia), and PRC 'cyber special operations'."},
+        {"date": "2026-06-10", "title": "Disrupting malicious uses of AI: June 2026", "url": "https://cdn.openai.com/pdf/96b559fa-c165-4575-805d-e636909e2f78/June-2026-Threat-Report.pdf", "status": "ingested", "note": "PRC influence operations targeting US AI debates: Data Center Bandwagon + Tech and Tariffs (+ linked ChatGPT-compromise cluster)."},
+        {"date": "2026-12-15", "title": "How OpenAI disrupted a deceptive Russian war recruitment operation", "url": "https://oai.link/disrupting-deceptive-war-recruitment-russia", "status": "ingested", "note": "OpenAI's companion report to Anthropic GTG-23003 (same Skala Technologies op); joint with Meta. Authenticated: Anthropic's report links OpenAI's via the oai.link shortener, which 302-redirects to the microsite disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site. Adds hard IOCs Anthropic's page text omitted (APK SHA-256, ru.oneclickvisa.app package, C2 endpoints, skala[.]chat, corporate registrations)."}
       ]
     },
     "meta": {
@@ -61,7 +66,9 @@
       "reports": [
         {"date": "2025-01-29", "title": "Adversarial Misuse of Generative AI (GTIG)", "url": "https://services.google.com/fh/files/misc/adversarial-misuse-generative-ai.pdf", "status": "ingested"},
         {"date": "2026-02-12", "title": "GTIG AI Threat Tracker", "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use", "status": "ingested"},
-        {"date": "2026-09-08", "title": "GTIG AI Threat Tracker: From Prompting to Autonomy - The Evolution of Adversarial AI", "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai", "status": "ingested"}
+        {"date": "2026-05-11", "title": "GTIG AI Threat Tracker: Adversaries Leverage AI for Vulnerability Exploitation, Augmented Operations, and Initial Access", "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access", "status": "ingested"},
+        {"date": "2026-09-08", "title": "GTIG AI Threat Tracker: From Prompting to Autonomy - The Evolution of Adversarial AI", "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai", "status": "ingested"},
+        {"date": "2026-11-16", "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold", "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold", "status": "ingested"}
       ]
     },
     "tiktok": {
